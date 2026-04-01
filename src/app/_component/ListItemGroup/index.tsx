@@ -31,13 +31,16 @@ const ListItemGroup: React.FC<ListItemGroupProps> = ({ items, setItems, onDelete
 
     return (
         <div className="flex flex-col">
-            <button className="inline-flex h-8 items-center justify-center rounded-md bg-gray-500 px-3 m-2 font-medium text-neutral-50 transition active:scale-110" onClick={handleDeleteDatabase}>すべての会話を削除</button>
-            {items.map((item) => (
-                <ListItem
-                    key={item.id}
-                    item={item}
-                    onDelete={onDelete} />
-            ))}
+            <button className="inline-flex h-8 items-center justify-center rounded-md bg-gray-500 px-3 m-2 font-medium text-neutral-50 transition active:scale-110" onClick={handleDeleteDatabase}disabled={items.length === 0}>すべての会話を削除</button>
+            {items.length === 0 ? ( // itemsが空の場合の表示
+                <div className="text-center text-gray-500 mt-4">
+                    会話記録がありません
+                </div>
+            ) : (
+                items.map((item) => (
+                    <ListItem key={item.id} item={item} onDelete={onDelete} />
+                ))
+            )}
         </div>
     );
 };

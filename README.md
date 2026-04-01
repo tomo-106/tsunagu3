@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# つなぐ3
 
-## Getting Started
+音声入力を活用したコミュニケーション支援Webアプリケーション
 
-First, run the development server:
+![つなぐ3のスクリーンショット](./screenshot.png)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 概要
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+聴覚障害者・シニアの方とのコミュニケーションを支援するWebアプリケーションです。  
+デバイスの音声入力機能を活用し、会話をリアルタイムでテキスト化します。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+実際に聴覚障害者の方とコミュニケーションする機会があり、筆談の不便さを体感したことから、  
+「音声入力技術を使えば、より自然なコミュニケーションができる」と考え、開発しました。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## デモ
 
-## Learn More
+URLは、トモのポートフォリオ（職務経歴有り）に記載しています。
 
-To learn more about Next.js, take a look at the following resources:
+※ 音声入力機能を試すには、デバイスのマイク権限が必要です。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 主な機能
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **音声入力機能の活用**  
+  キーボードやデバイスの音声入力機能を使って、会話をテキスト化
 
-## Deploy on Vercel
+- **文字サイズ変更機能**  
+  視認性向上のため、文字サイズを自由に調整可能
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **会話の保存機能**  
+  IndexedDBを使って、保存したい会話のみブラウザに保存可能
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Google検索連携**  
+  会話中に気になった単語をその場でGoogle検索
+
+## 使用技術
+
+- **React** ^18
+- **TypeScript** ^5
+- **Tailwind CSS** ^3.4.1
+- **IndexedDB**（ブラウザローカルストレージ）
+
+## 技術的なポイント
+
+### 1. 音声入力の実装
+
+デバイスの純正音声入力機能を活用することで、精度の高い音声認識を実現。  
+Web Speech APIに依存せず、ユーザーが慣れた入力方法を使える設計。
+
+### 2. IndexedDBでのデータ永続化
+
+会話履歴をブラウザのIndexedDBに保存することで、サーバー不要のローカル保存を実現。  
+プライバシーを保護しながら、必要な会話のみを保存できます。
+
+### 3. レスポンシブデザイン
+
+Tailwind CSSを使用し、スマートフォンからデスクトップまで、  
+あらゆるデバイスで快適に使えるUI/UXを実装。
+
+## 使い方
+
+1. アプリを開く
+2. テキスト入力欄にカーソルを合わせる
+3. デバイスの音声入力機能を起動（キーボードのマイクボタンなど）
+4. 話した内容が自動的にテキスト化される
+5. 文字サイズボタンで、相手が見やすいサイズに調整
+6. 保存したい会話は「保存」ボタンで任意に保存可能
+
+## 開発の背景
+
+### きっかけ
+
+聴覚障害者の方とコミュニケーションする機会があり、筆談では時間がかかり、スムーズな会話が難しいと感じました。
+
+### 課題
+
+- 筆談は時間がかかる
+- リアルタイムでの自然な会話が困難
+- 文字が小さくてシニアの方には見づらい
+
+### 解決策
+
+- 音声入力で素早くテキスト化
+- リアルタイムで会話内容を表示
+- 文字サイズを自由に変更できる機能
+- 必要な会話のみ保存できる機能
+
+## 今後の展望
+
+- [ ] 音声読み上げ機能の追加
+- [ ] Firebaseと連携してアカウントごとにサーバー保存
+
+## 作成者
+
+[@tomo-106](https://github.com/tomo-106/)
+
+---
+
+**社会貢献を目指した個人開発プロジェクトです。**
