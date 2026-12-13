@@ -2,8 +2,7 @@
 
 音声入力を活用したコミュニケーション支援Webアプリケーション
 
-<img width="1200" height="1200" alt="screenshot" src="https://github.com/user-attachments/assets/8f4ea1d4-3e9c-4d09-b396-a5179c3a1538" />
-
+<img width="1200" height="1200" alt="screenshot" src="https://github.com/user-attachments/assets/b2a4684e-2d7b-4ba6-accb-c4230c3203b5" />
 
 ## 概要
 
@@ -30,8 +29,12 @@ URLは、トモのポートフォリオ（職務経歴有り）に記載して�
 - **会話の保存機能**  
   IndexedDBを使って、保存したい会話のみブラウザに保存可能
 
+<img width="1200" height="700" alt="tsunagu3-01" src="https://github.com/user-attachments/assets/42ceea8a-2932-4835-83ac-3a328ee692dc" />
+
 - **Google検索連携**  
   会話中に気になった単語をその場でGoogle検索
+
+<img width="1200" height="700" alt="tsunagu3-02" src="https://github.com/user-attachments/assets/f764d444-5361-4ddb-854c-c6145a49082b" />
 
 ## 使用技術
 
