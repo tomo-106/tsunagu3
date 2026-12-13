@@ -2,7 +2,8 @@
 
 音声入力を活用したコミュニケーション支援Webアプリケーション
 
-![つなぐ3のスクリーンショット](./screenshot.png)
+<img width="1200" height="1200" alt="screenshot" src="https://github.com/user-attachments/assets/8f4ea1d4-3e9c-4d09-b396-a5179c3a1538" />
+
 
 ## 概要
 
